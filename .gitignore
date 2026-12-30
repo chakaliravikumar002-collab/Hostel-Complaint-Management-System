@@ -1,0 +1,26 @@
+# Compiled Java files
+*.class
+bin/
+out/
+target/
+
+# Eclipse files
+.metadata/
+.settings/
+*.launch
+
+# Sensitive configuration files
+.env
+.env.*
+db.properties
+config.properties
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Development testing classes
+/src/main/Test*.java
